@@ -1,0 +1,15 @@
+KNN is used for classification problem, recommendation systema, pattern recognization, similarity based prediction
+
+what is KNN??
+-------------
+KNN stands for K-Nearest Neighbor
+it works using similarity and distance
+it doesnot learn equations like logistic reg. and SVM
+==============================================================
+
+how KNN works?
+--------------
+step1 : choose the k value
+step2 : find nearest Neighbor
+step3 : check majority class
+step4 : assign predicted class
